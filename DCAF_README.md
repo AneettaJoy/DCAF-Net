@@ -1,0 +1,2 @@
+# DCAF-Net
+Code-only reproduction notebook for the grouped experiments. Open `DCAF_Net_Public.ipynb` in Jupyter or Colab. Configure authorized local inputs as described in its opening section. No clinical data, original manifests, weights, or saved predictions are included. The notebook was syntax-checked but not executed end to end. Exact reproduction requires the original private inputs and compatible dependencies. Do not commit generated outputs or patient-related metadata.
